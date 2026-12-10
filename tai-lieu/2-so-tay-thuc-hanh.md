@@ -36,7 +36,7 @@ Bạn xây một CRM nội bộ cho HVN Group (6 vai trò: Giám đốc, Sales A
 | `an@crm-mini.test` (Sales Manager) | 15 lead của cả nhóm |
 | `lan@crm-mini.test` (Sales) | 3 lead của Lan |
 | `ketoan@crm-mini.test` (Kế toán) | Không có mục Lead; gõ thẳng đường link trang Lead thì bị chặn |
-| `giamdoc@crm-mini.test` (Giám đốc) | Toàn bộ 15 lead và mục quản trị thành viên |
+| `giamdoc@crm-mini.test` (Giám đốc) | Toàn bộ 15 lead (màn Thành viên làm ở phase sau) |
 
 ## Bị kẹt thì làm gì
 

@@ -149,7 +149,7 @@ Kiểm phase 1 (mật khẩu `thu-workshop-2026`):
 | `an@crm-mini.test` (Sales Manager) | 15 lead của cả nhóm |
 | `lan@crm-mini.test` (Sales) | 3 lead của Lan |
 | `ketoan@crm-mini.test` (Kế toán) | Không có mục Lead; gõ thẳng đường link trang Lead thì bị chặn |
-| `giamdoc@crm-mini.test` (Giám đốc) | Toàn bộ 15 lead và mục quản trị thành viên |
+| `giamdoc@crm-mini.test` (Giám đốc) | Toàn bộ 15 lead (màn Thành viên làm ở phase sau) |
 
 Đạt hết thì làm phase tiếp theo; chưa đạt thì dùng câu "Báo lỗi cho AI" ở cuối tài liệu.
 
