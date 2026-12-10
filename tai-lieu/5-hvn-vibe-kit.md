@@ -64,6 +64,34 @@ Bản cài trong thư mục người dùng dùng được cho mọi app.
 5. Trước khi cho người khác dùng: `/danh-gia-bao-mat` rà cả app. Trước khi cho dữ liệu khách thật vào: đi hết
    `file-mau/checklist-10-diem.md`.
 
+## Cài thêm skill theo công nghệ (sau buổi)
+
+Tám skill ở trên lo **cách làm** (hỏi, lên kế hoạch, làm, kiểm). Còn **kiến thức về từng thư viện** thì trong buổi đã có tệp
+`docs/cong-nghe.md`: phiên bản đã ghim và các bẫy đã gặp thật khi chạy thử. Đó chính là skill riêng cho bộ công nghệ của app CRM, nên
+hôm nay không cần cài thêm.
+
+Khi app lớn dần hoặc dùng thêm thư viện mới, có thể cài skill do chính nhà làm thư viện viết. Đã kiểm ngày 10/12/2026:
+
+| Công nghệ | Nguồn chính chủ | Ghi chú |
+|---|---|---|
+| Next.js | Kho `vercel/next.js`, thư mục `skills` | Từ Next.js 16.3, tài liệu tra cứu đúng phiên bản đã đi kèm trong thư viện và lệnh chạy thử tự thêm luật vào `AGENTS.md`, `CLAUDE.md`. Skill trong kho chủ yếu để tối ưu tốc độ, cài khi cần |
+| shadcn/ui | Kho `shadcn-ui/ui`, thư mục `skills/shadcn` | Giúp AI thêm, sửa, phối thành phần giao diện đúng cách |
+| Better Auth (đăng nhập) | Kho `better-auth/skills` | Có skill hướng dẫn chung, đăng nhập email và mật khẩu, tổ chức, xác thực hai lớp, bảo mật |
+
+Ba điều cần giữ:
+
+1. **Chỉ lấy từ kho chính chủ.** Trên mạng có rất nhiều bản chép lại không rõ ai viết. Skill là lời dặn mà AI làm theo với quyền chạy
+   lệnh trên máy bạn, nên nguồn lạ cũng rủi ro như cài phần mềm lạ.
+2. **Đọc trước khi cài.** Mở `SKILL.md`, xem nó bảo AI làm gì và được chạy lệnh nào.
+3. **Đúng phiên bản.** Skill viết cho bản cũ có thể kéo AI dùng cú pháp cũ. Kiểm phiên bản trong `package.json` trước.
+
+Câu lệnh mẫu, gõ trong thư mục dự án:
+
+```text
+Tìm skill chính chủ cho Next.js (hoặc shadcn/ui, Better Auth) đúng phiên bản trong package.json. Cho tôi xem nguồn và nội dung SKILL.md,
+giải thích ngắn nó dạy AI làm gì. Chỉ cài vào dự án này khi tôi đồng ý; cài xong ghi vào AGENTS.md là đang dùng skill nào.
+```
+
 ## Nếu bị kẹt
 
 | Gặp | Làm |
