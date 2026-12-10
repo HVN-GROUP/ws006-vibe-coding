@@ -6,9 +6,9 @@ Bạn xây một CRM nội bộ cho HVN Group (6 vai trò: Giám đốc, Sales A
 
 | Giờ | Việc bạn làm |
 |---|---|
-| 9h00–9h06 | Mở đầu. Bước 0: tạo `vibe-coding`, tải và giải nén gói; Bước 1: dán câu lệnh cài đặt, AI chạy nền. |
-| 9h06–9h16 | Trong lúc AI cài: Bước 5, đăng ký Vibe Hosting dùng thử và chạy lệnh kết nối MCP (chưa thoát công cụ AI). |
-| 9h16–9h48 | Nghe lý thuyết vibe coding và quy trình 20 bước, 5 chặng; bấm Cho phép khi AI hỏi. |
+| 9h00–9h08 | Mở đầu. Bước 0: tạo `vibe-coding`, tải và giải nén gói; Bước 1: dán câu lệnh cài đặt, AI chạy nền. |
+| 9h08–9h18 | Trong lúc AI cài: Bước 5, đăng ký Vibe Hosting dùng thử và chạy lệnh kết nối MCP (chưa thoát công cụ AI). |
+| 9h18–9h48 | Nghe lý thuyết vibe coding và quy trình 20 bước, 5 chặng; bấm Cho phép khi AI hỏi. |
 | 9h48–9h52 | Đọc bảng Đã sẵn sàng, thoát hẳn rồi mở lại công cụ AI; hỏi "Liệt kê các công cụ của hvn-vibe". |
 | 9h52–10h02 | Bước 2: tạo bối cảnh dự án, đọc lướt AGENTS.md; so Excel với app. |
 | 10h02–10h28 | Bước 3: `/tim-hieu`, `/xin-y-kien`, `/len-ke-hoach`; mở `ke-hoach.html`. |
