@@ -182,9 +182,11 @@ Soát lỗi trước:
 Sửa hết lỗi mức Nghiêm trọng và Cao, rồi đưa lên:
 
 ```text
-/dua-len crm-hvn-<tên bạn>
+/dua-len crm-<tên bạn>
 Đặt thêm biến bí mật SETUP_CODE với giá trị ngẫu nhiên, báo tôi mã này đúng một lần.
 ```
+
+Tên app chỉ gồm chữ thường, số, dấu gạch ngang, ví dụ `crm-lan`; Vibe Hosting không cho đặt tên có chữ `hvn`.
 
 AI báo mã cài đặt và mật khẩu tài khoản thử một lần: chép ra chỗ an toàn ngay. Sau đó:
 
