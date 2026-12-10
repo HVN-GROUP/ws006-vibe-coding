@@ -20,6 +20,19 @@ hỏi trong chat. Thứ gì đã có thì bỏ qua.
 
 Máy hỏi mật khẩu thì chỉ gõ vào hộp thoại của máy. Mật khẩu thật, khoá, token thì không bao giờ dán vào khung chat.
 
+## Câu lệnh trong buổi
+
+Mở **[Câu lệnh mẫu](tai-lieu/3-cau-lenh-mau.md)**, bấm nút chép ở góc mỗi khối câu lệnh, dán vào khung chat của công cụ AI.
+
+| Tài liệu | Dùng khi |
+|---|---|
+| [1. Cài đặt máy đầu buổi](tai-lieu/1-huong-dan-chuan-bi.md) | Phút đầu: câu lệnh A, bảng "Đã sẵn sàng" |
+| [2. Sổ tay thực hành](tai-lieu/2-so-tay-thuc-hanh.md) | Lịch 120 phút, từng bước, bị kẹt thì làm gì |
+| [3. Câu lệnh mẫu](tai-lieu/3-cau-lenh-mau.md) | Mọi câu lệnh xây CRM Mini, bảng kiểm, gợi ý tự động hoá |
+| [4. Hướng dẫn đưa app lên Vibe Hosting](tai-lieu/4-huong-dan-deploy.md) | Kết nối Vibe Hosting, đưa lên, quay lại bản cũ |
+| [5. HVN Vibe Kit](tai-lieu/5-hvn-vibe-kit.md) | Bộ skill 8 bước, dùng cho app của riêng bạn sau buổi |
+| [Tệp mẫu](tai-lieu/file-mau/) | Mẫu AGENTS.md, CLAUDE.md, checklist 10 điểm, thẻ thuật ngữ, công nghệ CRM Mini |
+
 ## Tải gói
 
 **[Tải ws006-vibe-coding.zip](https://github.com/HVN-GROUP/ws006-vibe-coding/releases/latest/download/ws006-vibe-coding.zip)**
