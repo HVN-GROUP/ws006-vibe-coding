@@ -31,6 +31,7 @@ Mở **[Câu lệnh mẫu](tai-lieu/3-cau-lenh-mau.md)**, bấm nút chép ở g
 | [3. Câu lệnh mẫu](tai-lieu/3-cau-lenh-mau.md) | Mọi câu lệnh xây CRM Mini, bảng kiểm, gợi ý tự động hoá |
 | [4. Hướng dẫn đưa app lên Vibe Hosting](tai-lieu/4-huong-dan-deploy.md) | Kết nối Vibe Hosting, đưa lên, quay lại bản cũ |
 | [5. HVN Vibe Kit](tai-lieu/5-hvn-vibe-kit.md) | Bộ skill 8 bước, dùng cho app của riêng bạn sau buổi |
+| [6. GitHub](tai-lieu/6-github.md) | Sau buổi: cất mã app lên GitHub, làm cùng đồng nghiệp, đổi máy |
 | [Tệp mẫu](tai-lieu/file-mau/) | Mẫu AGENTS.md, CLAUDE.md, checklist 10 điểm, thẻ thuật ngữ, công nghệ CRM Mini |
 
 ## Tải gói

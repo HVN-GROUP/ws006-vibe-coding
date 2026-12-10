@@ -75,6 +75,8 @@ Mang câu lệnh ở mục G của `3-cau-lenh-mau.md` về: email khi có lead 
 | 3 | Gọi `/danh-gia-bao-mat`, đi hết checklist 10 điểm trước khi dùng dữ liệu thật. |
 | 4 | Chọn tiếp tục tự làm hoặc dùng SaaS; nếu giữ app thì chọn gói hosting phù hợp và nhập dữ liệu thật theo từng nhóm nhỏ. |
 
+Muốn cất mã app lên mạng, làm cùng đồng nghiệp hoặc đổi máy: kết nối GitHub theo `6-github.md` (làm lúc nào cũng được).
+
 ---
 
 HVN GROUP · www.hvn.vn
