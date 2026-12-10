@@ -23,12 +23,12 @@ Máy hỏi mật khẩu thì chỉ gõ vào hộp thoại của máy. Mật kh�
 ## Tải gói
 
 **[Tải ws006-vibe-coding.zip](https://github.com/HVN-GROUP/ws006-vibe-coding/releases/latest/download/ws006-vibe-coding.zip)**
-(câu lệnh B ở phần chuẩn bị thực hành tự tải; chỉ tải tay khi AI báo không tải được). Giải nén vào thư mục `vibe-coding`.
+Trong buổi không cần tải gói: mọi người bắt đầu từ thư mục `crm-mini` trống, câu lệnh bối cảnh tự tải tệp Excel mẫu ([crm-mini.xlsx](https://github.com/HVN-GROUP/ws006-vibe-coding/releases/latest/download/crm-mini.xlsx)). Gói chứa tài liệu, bộ skill và bản dự phòng.
 
 | Thư mục | Nội dung |
 |---|---|
-| `crm-mini/` | Thư mục bạn sẽ xây app CRM Mini: lúc đầu chỉ có tệp Excel dữ liệu mẫu `du-lieu-mau/crm-mini.xlsx` |
-| `chuan-bi/` | Danh sách thư viện để câu lệnh trên tải sẵn vào máy |
+| `crm-mini/` | Bản dự phòng của thư mục khởi đầu: chỉ có tệp Excel dữ liệu mẫu `du-lieu-mau/crm-mini.xlsx` |
+| `chuan-bi/` | Danh sách thư viện của app, dùng để tải sẵn khi mạng yếu |
 | `tai-lieu/` | Kiểm tra máy, sổ tay thực hành, câu lệnh mẫu, hướng dẫn đưa app lên Vibe Hosting, HVN Vibe Kit, tệp mẫu. Mở `tai-lieu/tai-lieu.html` để đọc cả bộ trên một trang |
 | `vibe-kit/` | 8 skill HVN Vibe Kit, dùng khi máy không vào được GitHub (bình thường cài bằng link https://github.com/HVN-GROUP/hvn-vibe-kit) |
 
