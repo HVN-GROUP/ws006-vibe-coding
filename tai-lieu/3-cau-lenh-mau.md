@@ -105,6 +105,9 @@ Những gì tôi chưa nói rõ (tiêu chí lead nóng lạnh, các giai đoạn
 kèm phương án bạn khuyên chọn.
 ```
 
+AI hỏi lần lượt từng câu, mỗi câu có phương án A, B và phương án nó khuyên. Trả lời từng câu (ví dụ "A"); muốn đi
+nhanh thì gõ "Theo khuyến nghị cho tất cả các câu còn lại". AI ghi các lựa chọn vào `docs/de-bai.md`.
+
 ### 3b. Nghe AI tư vấn
 
 ```text
@@ -163,7 +166,8 @@ Làm bước này trong lúc chờ AI làm phase 1, để tới lúc đưa lên 
 1. Mở https://hvn.vn/vibe-hosting, bấm **Dùng thử miễn phí 3 ngày**, tự đăng ký, tạo dự án, mở tab **AI agent**.
 2. Gõ **Tên gợi nhớ**, mở **Cho AI làm thêm**, tích **Tạo database**, bấm **Tạo lệnh cài cho AI**, chọn đúng công cụ AI và hệ điều hành.
 3. Chạy lệnh cài trang đưa ra trong Terminal (macOS) hoặc PowerShell (Windows). Lệnh có token: không dán vào khung chat.
-4. Thoát hẳn công cụ AI, mở lại, hỏi: "Liệt kê các công cụ của hvn-vibe". Thấy deploy và `security_check` là đạt.
+4. Chờ AI làm xong phase 1 và dừng chờ bạn kiểm (thoát lúc AI đang làm sẽ cắt ngang việc), rồi thoát hẳn công cụ AI, mở lại, hỏi:
+   "Liệt kê các công cụ của hvn-vibe". Thấy deploy và `security_check` là đạt.
 
 Chi tiết từng bước có ảnh: `ws006-vibe-coding/tai-lieu/4-huong-dan-deploy.md`.
 
