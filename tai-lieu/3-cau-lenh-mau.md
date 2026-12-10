@@ -38,8 +38,11 @@ trong chat. Thứ gì đã có thì bỏ qua.
 Xong thì in bảng "Đã sẵn sàng" ba dòng Node.js, Git, Bộ skill; mỗi dòng ghi Đạt hoặc Chưa đạt kèm lý do dễ hiểu.
 ```
 
+Gửi xong, trong lúc AI cài, làm luôn **Bước 5** (đăng ký và kết nối Vibe Hosting, ở gần cuối tài liệu này) trên trình duyệt.
+
 Bảng ghi đủ ba dòng Đạt thì **thoát hẳn** công cụ AI rồi mở lại thư mục `vibe-coding`. Gõ `/` (Claude) hoặc `$` (Codex), thấy
-`tim-hieu` trong danh sách gợi ý là đạt.
+`tim-hieu` trong danh sách gợi ý là đạt. Hỏi thêm "Liệt kê các công cụ của hvn-vibe", thấy deploy và `security_check` là kết nối Vibe
+Hosting đạt.
 
 ## Bước 2. Tạo bối cảnh dự án
 
@@ -161,12 +164,12 @@ Mỗi phase xong lại gõ `/kiem-thu phase <số>` và tự thử theo danh sá
 
 ## Bước 5. Kết nối Vibe Hosting
 
-Làm bước này trong lúc chờ AI làm phase 1, để tới lúc đưa lên không phải chờ.
+Làm bước này ngay sau khi gửi câu lệnh Bước 1, trong lúc AI đang cài, để tới lúc đưa lên không phải chờ.
 
 1. Mở https://hvn.vn/vibe-hosting, bấm **Dùng thử miễn phí 3 ngày**, tự đăng ký, tạo dự án, mở tab **AI agent**.
 2. Gõ **Tên gợi nhớ**, mở **Cho AI làm thêm**, tích **Tạo database**, bấm **Tạo lệnh cài cho AI**, chọn đúng công cụ AI và hệ điều hành.
 3. Chạy lệnh cài trang đưa ra trong Terminal (macOS) hoặc PowerShell (Windows). Lệnh có token: không dán vào khung chat.
-4. Chờ AI làm xong phase 1 và dừng chờ bạn kiểm (thoát lúc AI đang làm sẽ cắt ngang việc), rồi thoát hẳn công cụ AI, mở lại, hỏi:
+4. Chưa thoát công cụ AI lúc này (AI đang cài, thoát sẽ cắt ngang). Chờ AI in bảng "Đã sẵn sàng" rồi mới thoát hẳn, mở lại, hỏi:
    "Liệt kê các công cụ của hvn-vibe". Thấy deploy và `security_check` là đạt.
 
 Chi tiết từng bước có ảnh: `ws006-vibe-coding/tai-lieu/4-huong-dan-deploy.md`.
