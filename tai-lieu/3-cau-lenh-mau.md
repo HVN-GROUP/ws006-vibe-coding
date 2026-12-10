@@ -94,6 +94,7 @@ Tài khoản thử, mật khẩu chung lấy từ SEED_PASSWORD trong .env (chư
 2. Lead: danh sách lead, giao người phụ trách, chấm lead nóng hay lạnh theo tiêu chí rõ ràng.
 3. Deal: xem theo giai đoạn kiểu Pipedrive; trang chi tiết deal có ghi chú, các hoạt động liên quan và lịch sử thay đổi.
 4. Báo cáo: các báo cáo phù hợp với một phần mềm CRM; mỗi vai trò chỉ thấy số liệu mình được phép xem.
+5. Chung cho lead, deal, khách hàng, thành viên: có đủ thêm, sửa, lưu trữ. Không cho xoá hẳn khỏi hệ thống: bản ghi lưu trữ ẩn khỏi danh sách nhưng vẫn xem lại và khôi phục được, ghi rõ ai lưu trữ và lúc nào.
 
 Những gì tôi chưa nói rõ (tiêu chí lead nóng lạnh, các giai đoạn deal, loại hoạt động, bộ báo cáo, bố cục màn hình), hãy hỏi tôi kèm phương án bạn khuyên chọn.
 ```
