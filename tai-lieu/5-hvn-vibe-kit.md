@@ -88,8 +88,7 @@ Ba điều cần giữ:
 Câu lệnh mẫu, gõ trong thư mục dự án:
 
 ```text
-Tìm skill chính chủ cho Next.js (hoặc shadcn/ui, Better Auth) đúng phiên bản trong package.json. Cho tôi xem nguồn và nội dung SKILL.md,
-giải thích ngắn nó dạy AI làm gì. Chỉ cài vào dự án này khi tôi đồng ý; cài xong ghi vào AGENTS.md là đang dùng skill nào.
+Tìm skill chính chủ cho Next.js (hoặc shadcn/ui, Better Auth) đúng phiên bản trong package.json. Cho tôi xem nguồn và nội dung SKILL.md, giải thích ngắn nó dạy AI làm gì. Chỉ cài vào dự án này khi tôi đồng ý; cài xong ghi vào AGENTS.md là đang dùng skill nào.
 ```
 
 ## Nếu bị kẹt

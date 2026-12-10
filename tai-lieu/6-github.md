@@ -35,9 +35,7 @@ Mở thư mục app (ví dụ `crm-mini`) trong công cụ AI, dán câu dưới
 nhập và bấm xác nhận; mật khẩu GitHub chỉ gõ trên trang GitHub, không gõ vào khung chat.
 
 ```text
-Kết nối thư mục app này với GitHub giúp tôi. Cài GitHub CLI nếu máy chưa có, đăng nhập GitHub bằng trình duyệt (tôi tự đăng nhập và
-bấm xác nhận, không hỏi mật khẩu trong chat). Trước khi đẩy, kiểm .gitignore đã bỏ qua .env, .data, node_modules, .next và không có
-khoá hay mật khẩu nào trong mã. Tạo kho riêng tư (private) cùng tên thư mục, đẩy toàn bộ lịch sử lên, rồi đưa tôi đường link kho.
+Kết nối thư mục app này với GitHub giúp tôi. Cài GitHub CLI nếu máy chưa có, đăng nhập GitHub bằng trình duyệt (tôi tự đăng nhập và bấm xác nhận, không hỏi mật khẩu trong chat). Trước khi đẩy, kiểm .gitignore đã bỏ qua .env, .data, node_modules, .next và không có khoá hay mật khẩu nào trong mã. Tạo kho riêng tư (private) cùng tên thư mục, đẩy toàn bộ lịch sử lên, rồi đưa tôi đường link kho.
 ```
 
 Kiểm: mở link kho AI đưa, thấy chữ **Private** cạnh tên kho, thấy các tệp mã và các mốc đã lưu; không thấy tệp `.env` hay thư mục
@@ -62,8 +60,7 @@ Lấy bản mới nhất từ GitHub về, cho tôi biết có gì thay đổi.
 Máy mới cài Node.js, Git như câu lệnh A của buổi học, rồi mở một thư mục trống trong công cụ AI và dán:
 
 ```text
-Tải kho crm-mini của tôi trên GitHub về thư mục này (đăng nhập GitHub bằng trình duyệt nếu cần), cài thư viện, tạo tệp .env từ
-.env.example (hỏi tôi giá trị nào cần điền, không tự bịa mật khẩu), rồi chạy thử app trên máy.
+Tải kho crm-mini của tôi trên GitHub về thư mục này (đăng nhập GitHub bằng trình duyệt nếu cần), cài thư viện, tạo tệp .env từ .env.example (hỏi tôi giá trị nào cần điền, không tự bịa mật khẩu), rồi chạy thử app trên máy.
 ```
 
 ## Mời đồng nghiệp cùng làm

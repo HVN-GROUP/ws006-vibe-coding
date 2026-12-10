@@ -1,8 +1,11 @@
 # Câu lệnh xây CRM nội bộ bằng AI: chép là chạy
 
 Tài liệu này dẫn bạn từ một thư mục trống tới một CRM nội bộ chạy trên mạng. Bạn không cần biết viết code: mỗi bước có một khối câu
-lệnh, chép nguyên khối (bản PDF: bôi đen cả khối rồi bấm Ctrl+C, trên Mac là Cmd+C; bản trên GitHub: bấm nút chép ở góc khối), dán vào
-khung chat của công cụ AI rồi gửi.
+lệnh, chép nguyên khối, dán vào khung chat của công cụ AI rồi gửi.
+
+**Chép cho sạch:** bấm nút chép ở góc mỗi khối trong bản trên
+[GitHub](https://github.com/HVN-GROUP/ws006-vibe-coding/blob/main/tai-lieu/3-cau-lenh-mau.md). Chép từ PDF hay bị xuống dòng giữa câu; AI
+vẫn hiểu đúng.
 
 **Cách đọc câu lệnh**
 
@@ -27,14 +30,10 @@ khung chat của công cụ AI rồi gửi.
 Bộ skill là 8 quy trình làm app soạn sẵn (tìm hiểu, xin ý kiến, lên kế hoạch, làm, kiểm thử, soát lỗi, đánh giá bảo mật, đưa lên).
 
 ```text
-Cài giúp tôi ba thứ. Tự làm hết, chỉ dừng khi cần tôi bấm đồng ý. Cần mật khẩu máy thì để hệ điều hành tự hiện hộp thoại, không hỏi
-trong chat. Thứ gì đã có thì bỏ qua.
+Cài giúp tôi ba thứ. Tự làm hết, chỉ dừng khi cần tôi bấm đồng ý. Cần mật khẩu máy thì để hệ điều hành tự hiện hộp thoại, không hỏi trong chat. Thứ gì đã có thì bỏ qua.
 1. Node.js 24: Windows cài bằng PowerShell, macOS cài qua Homebrew (chưa có Homebrew thì cài Homebrew trước).
 2. Git: Windows cài bằng PowerShell, macOS cài qua Homebrew.
-3. Bộ skill HVN Vibe Kit, cài riêng cho dự án này: nếu bạn là Claude thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/claude/
-   vào .claude/skills/; nếu bạn là Codex thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/codex/ vào .agents/skills/. Giữ
-   nguyên mọi tệp bên trong. Kiểm đủ 8 skill: tim-hieu, xin-y-kien, len-ke-hoach, lam, kiem-thu, soat-loi, danh-gia-bao-mat, dua-len;
-   mỗi skill có tệp SKILL.md.
+3. Bộ skill HVN Vibe Kit, cài riêng cho dự án này: nếu bạn là Claude thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/claude/ vào .claude/skills/; nếu bạn là Codex thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/codex/ vào .agents/skills/. Giữ nguyên mọi tệp bên trong. Kiểm đủ 8 skill: tim-hieu, xin-y-kien, len-ke-hoach, lam, kiem-thu, soat-loi, danh-gia-bao-mat, dua-len; mỗi skill có tệp SKILL.md.
 Xong thì in bảng "Đã sẵn sàng" ba dòng Node.js, Git, Bộ skill; mỗi dòng ghi Đạt hoặc Chưa đạt kèm lý do dễ hiểu.
 ```
 
@@ -56,22 +55,17 @@ Chưa viết mã.
 Về app:
 - CRM nội bộ của HVN Group (website hvn.vn), công ty bán tên miền, hosting và các dịch vụ gia hạn theo kỳ như Google Workspace.
 - Giao diện tham khảo CRM Pipedrive, màu chủ đạo đỏ, dựng bằng thư viện shadcn/ui (https://github.com/shadcn-ui/ui).
-- Công nghệ, nền tảng triển khai và các bẫy đã biết: chép ba mục "Nền tảng triển khai", "Công nghệ", "Bẫy đã biết" của tệp
-  ws006-vibe-coding/tai-lieu/file-mau/crm-mini-cong-nghe.md vào docs/cong-nghe.md và làm đúng theo đó. Công nghệ đã chọn, không đổi;
-  nếu tôi hỏi thì giải thích vì sao chọn.
+- Công nghệ, nền tảng triển khai và các bẫy đã biết: chép ba mục "Nền tảng triển khai", "Công nghệ", "Bẫy đã biết" của tệp ws006-vibe-coding/tai-lieu/file-mau/crm-mini-cong-nghe.md vào docs/cong-nghe.md và làm đúng theo đó. Công nghệ đã chọn, không đổi; nếu tôi hỏi thì giải thích vì sao chọn.
 - App được đưa lên HVN Vibe Hosting.
 
 Cách làm việc với tôi:
 - Tôi không viết code. Giải thích bằng tiếng Việt dễ hiểu, không dùng từ chuyên môn khi không cần.
-- Chỗ nào tôi chưa nói rõ, hãy chỉ ra và cho mỗi chỗ 2 phương án kèm ưu nhược điểm, ghi rõ phương án bạn khuyên chọn. Tôi trả lời
-  "theo khuyến nghị" thì chọn phương án đó và ghi giả định vào docs/de-bai.md.
-- Kế hoạch nằm ở docs/ke-hoach.md, kèm bản ke-hoach.html ở thư mục gốc để tôi mở bằng trình duyệt: chia theo phase, mỗi việc một ô
-  tích. Làm xong việc nào thì tích việc đó trong cả hai tệp và ghi ngày.
+- Chỗ nào tôi chưa nói rõ, hãy chỉ ra và cho mỗi chỗ 2 phương án kèm ưu nhược điểm, ghi rõ phương án bạn khuyên chọn. Tôi trả lời "theo khuyến nghị" thì chọn phương án đó và ghi giả định vào docs/de-bai.md.
+- Kế hoạch nằm ở docs/ke-hoach.md, kèm bản ke-hoach.html ở thư mục gốc để tôi mở bằng trình duyệt: chia theo phase, mỗi việc một ô tích. Làm xong việc nào thì tích việc đó trong cả hai tệp và ghi ngày.
 - Cuối mỗi lượt làm việc, ghi nhật ký vào thư mục nhat-ky/, mỗi ngày một tệp YYYY-MM-DD.md: đã làm gì, kết quả kiểm, việc còn dở.
 - Dùng Git: bước nào đạt thì lưu một mốc với lời ghi rõ ràng.
 - Mật khẩu, khoá, token để trong .env hoặc biến bí mật trên Vibe Hosting, không ghi vào mã, không in ra chat.
-- Thư mục ws006-vibe-coding/ chỉ để tham khảo: không sửa, bỏ qua các tệp AGENTS.md, CLAUDE.md mẫu trong đó, và thêm thư mục này
-  vào .gitignore.
+- Thư mục ws006-vibe-coding/ chỉ để tham khảo: không sửa, bỏ qua các tệp AGENTS.md, CLAUDE.md mẫu trong đó, và thêm thư mục này vào .gitignore.
 ```
 
 Mở `AGENTS.md` đọc lướt. Thấy đúng ý thì sang bước 3.
@@ -82,22 +76,18 @@ Mở `AGENTS.md` đọc lướt. Thấy đúng ý thì sang bước 3.
 
 ```text
 /tim-hieu CRM nội bộ cho HVN Group.
-Tệp ws006-vibe-coding/crm-mini/du-lieu-mau/crm-mini.xlsx là bảng Excel quản lý khách hàng tôi đang dùng. Chép tệp này vào
-du-lieu-mau/ của dự án; app tự nhập dữ liệu từ tệp này ở lần chạy đầu.
+Tệp ws006-vibe-coding/crm-mini/du-lieu-mau/crm-mini.xlsx là bảng Excel quản lý khách hàng tôi đang dùng. Chép tệp này vào du-lieu-mau/ của dự án; app tự nhập dữ liệu từ tệp này ở lần chạy đầu.
 
 Tôi cần các phần sau.
 1. Thành viên và phân quyền, năm vai trò dựng sẵn:
 - Giám đốc: xem toàn bộ thông tin, quản trị toàn bộ hệ thống.
-- Sales Admin: giao lead cho Sales Manager hoặc Sales; quản lý đường nhận lead tự động từ biểu mẫu trên các website khác (mỗi
-  website một khoá bí mật riêng), kèm một trang biểu mẫu thử để tôi gửi thử lead.
+- Sales Admin: giao lead cho Sales Manager hoặc Sales; quản lý đường nhận lead tự động từ biểu mẫu trên các website khác (mỗi website một khoá bí mật riêng), kèm một trang biểu mẫu thử để tôi gửi thử lead.
 - Sales Manager: xem lead và deal của các Sales do mình quản lý.
 - Sales: xử lý lead và deal được giao cho mình.
 - Kế toán: chỉ xem báo cáo doanh thu dịch vụ.
-- Super Admin: có quyền như Giám đốc. Trang tạo Super Admin chỉ mở khi hệ thống chưa có Super Admin và phải nhập đúng mã cài đặt
-SETUP_CODE lưu trong .env hoặc biến bí mật; tạo xong thì trang này đóng, thành viên mới do Super Admin thêm.
+- Super Admin: có quyền như Giám đốc. Trang tạo Super Admin chỉ mở khi hệ thống chưa có Super Admin và phải nhập đúng mã cài đặt SETUP_CODE lưu trong .env hoặc biến bí mật; tạo xong thì trang này đóng, thành viên mới do Super Admin thêm.
 
-Tài khoản thử, mật khẩu chung lấy từ SEED_PASSWORD trong .env (chưa có thì tạo .env với SEED_PASSWORD=thu-workshop-2026 và
-SETUP_CODE=ma-cai-dat-2026):
+Tài khoản thử, mật khẩu chung lấy từ SEED_PASSWORD trong .env (chưa có thì tạo .env với SEED_PASSWORD=thu-workshop-2026 và SETUP_CODE=ma-cai-dat-2026):
 - Nhân viên trong sheet Nhân viên: Trưởng phòng thành Sales Manager quản lý cả nhóm, Nhân viên kinh doanh thành Sales.
 - Thêm giamdoc@crm-mini.test (Giám đốc), salesadmin@crm-mini.test (Sales Admin), ketoan@crm-mini.test (Kế toán).
 
@@ -105,8 +95,7 @@ SETUP_CODE=ma-cai-dat-2026):
 3. Deal: xem theo giai đoạn kiểu Pipedrive; trang chi tiết deal có ghi chú, các hoạt động liên quan và lịch sử thay đổi.
 4. Báo cáo: các báo cáo phù hợp với một phần mềm CRM; mỗi vai trò chỉ thấy số liệu mình được phép xem.
 
-Những gì tôi chưa nói rõ (tiêu chí lead nóng lạnh, các giai đoạn deal, loại hoạt động, bộ báo cáo, bố cục màn hình), hãy hỏi tôi
-kèm phương án bạn khuyên chọn.
+Những gì tôi chưa nói rõ (tiêu chí lead nóng lạnh, các giai đoạn deal, loại hoạt động, bộ báo cáo, bố cục màn hình), hãy hỏi tôi kèm phương án bạn khuyên chọn.
 ```
 
 AI hỏi lần lượt từng câu, mỗi câu có phương án A, B và phương án nó khuyên. Trả lời từng câu (ví dụ "A"); muốn đi
@@ -115,9 +104,7 @@ nhanh thì gõ "Theo khuyến nghị cho tất cả các câu còn lại". AI gh
 ### 3b. Nghe AI tư vấn
 
 ```text
-/xin-y-kien
-Đóng vai người đã làm nhiều CRM cho công ty bán dịch vụ gia hạn. Chỉ ra chỗ đề bài còn thiếu hoặc rủi ro về dữ liệu, phân quyền,
-bảo mật; đề xuất việc nên làm trước và việc nên để lần sau. Giải thích ngắn vì sao công nghệ trong docs/cong-nghe.md hợp với app này.
+/xin-y-kien Đóng vai người đã làm nhiều CRM cho công ty bán dịch vụ gia hạn. Chỉ ra chỗ đề bài còn thiếu hoặc rủi ro về dữ liệu, phân quyền, bảo mật; đề xuất việc nên làm trước và việc nên để lần sau. Giải thích ngắn vì sao công nghệ trong docs/cong-nghe.md hợp với app này.
 ```
 
 Đọc ý kiến của AI. Đồng ý thì trả lời "theo khuyến nghị", muốn khác thì nói rõ bạn muốn gì.
@@ -125,8 +112,7 @@ bảo mật; đề xuất việc nên làm trước và việc nên để lần 
 ### 3c. Kế hoạch
 
 ```text
-/len-ke-hoach
-Chia kế hoạch theo phase; phase nào xong cũng dùng được và kiểm được ngay. Phase 1 chỉ gồm đăng nhập, năm vai trò và danh sách lead.
+/len-ke-hoach Chia kế hoạch theo phase; phase nào xong cũng dùng được và kiểm được ngay. Phase 1 chỉ gồm đăng nhập, năm vai trò và danh sách lead.
 Trình bày bố cục giao diện: menu, các màn chính, vai trò nào thấy màn nào. Tạo luôn ke-hoach.html từ docs/ke-hoach.md. Chờ tôi duyệt.
 ```
 
@@ -135,8 +121,7 @@ Mở `ke-hoach.html` bằng trình duyệt để xem. Đồng ý thì sang bư�
 ## Bước 4. Làm từng phase
 
 ```text
-/lam Đồng ý kế hoạch, làm phase 1. Xong phase thì chạy thử, tích các việc đã xong trong ke-hoach.html, ghi nhật ký, lưu một mốc Git,
-rồi dừng chờ tôi kiểm.
+/lam Đồng ý kế hoạch, làm phase 1. Xong phase thì chạy thử, tích các việc đã xong trong ke-hoach.html, ghi nhật ký, lưu một mốc Git, rồi dừng chờ tôi kiểm.
 ```
 
 Khi AI báo xong, nhờ AI đưa danh sách việc cần tự thử:
@@ -186,8 +171,7 @@ Soát lỗi trước:
 Sửa hết lỗi mức Nghiêm trọng và Cao, rồi đưa lên:
 
 ```text
-/dua-len crm-<tên bạn>
-Đặt thêm biến bí mật SETUP_CODE với giá trị ngẫu nhiên, báo tôi mã này đúng một lần.
+/dua-len crm-<tên bạn> Đặt thêm biến bí mật SETUP_CODE với giá trị ngẫu nhiên, báo tôi mã này đúng một lần.
 ```
 
 Tên app chỉ gồm chữ thường, số, dấu gạch ngang, ví dụ `crm-lan`; Vibe Hosting không cho đặt tên có chữ `hvn`.
@@ -204,8 +188,7 @@ AI báo mã cài đặt và mật khẩu tài khoản thử một lần: chép r
 Cần có tài khoản GitHub. Dự án để chế độ riêng tư (private), chỉ bạn xem được.
 
 ```text
-Đẩy dự án lên một kho GitHub riêng tư (private) tên crm-hvn. Nếu máy chưa đăng nhập GitHub thì hướng dẫn tôi đăng nhập bằng trình
-duyệt, không hỏi mật khẩu trong chat. Kiểm không có tệp .env hay khoá bí mật nào bị đẩy lên.
+Đẩy dự án lên một kho GitHub riêng tư (private) tên crm-hvn. Nếu máy chưa đăng nhập GitHub thì hướng dẫn tôi đăng nhập bằng trình duyệt, không hỏi mật khẩu trong chat. Kiểm không có tệp .env hay khoá bí mật nào bị đẩy lên.
 ```
 
 ## Khi gặp sự cố
@@ -220,8 +203,7 @@ Tôi đang làm bước <số bước>. Tôi đã <việc vừa làm>. Kết qu�
 **Quay về bản đã chạy được**
 
 ```text
-Kết quả vừa rồi sai. Liệt kê các mốc Git gần nhất, quay về mốc gần nhất đã đạt. Trước khi quay, lưu riêng các thay đổi hiện tại để
-tôi xem lại nếu cần.
+Kết quả vừa rồi sai. Liệt kê các mốc Git gần nhất, quay về mốc gần nhất đã đạt. Trước khi quay, lưu riêng các thay đổi hiện tại để tôi xem lại nếu cần.
 ```
 
 **Phiên trò chuyện đã quá dài, AI trả lời chậm hoặc quên:** mở phiên mới trong cùng thư mục. AI đọc lại `AGENTS.md`,

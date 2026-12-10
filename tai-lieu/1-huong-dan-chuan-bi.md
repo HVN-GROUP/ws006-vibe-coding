@@ -19,14 +19,10 @@ Mang laptop có sạc và công cụ AI đã đăng nhập gói trả phí: Clau
 Chép câu lệnh dưới đây (in trên slide, và ở đầu trang `https://github.com/HVN-GROUP/ws006-vibe-coding` có nút chép), dán vào khung chat rồi gửi. AI cài Node.js 24, Git và chép bộ skill HVN Vibe Kit từ gói vào dự án; thứ gì máy đã có thì bỏ qua.
 
 ```text
-Cài giúp tôi ba thứ. Tự làm hết, chỉ dừng khi cần tôi bấm đồng ý. Cần mật khẩu máy thì để hệ điều hành tự hiện hộp thoại, không hỏi
-trong chat. Thứ gì đã có thì bỏ qua.
+Cài giúp tôi ba thứ. Tự làm hết, chỉ dừng khi cần tôi bấm đồng ý. Cần mật khẩu máy thì để hệ điều hành tự hiện hộp thoại, không hỏi trong chat. Thứ gì đã có thì bỏ qua.
 1. Node.js 24: Windows cài bằng PowerShell, macOS cài qua Homebrew (chưa có Homebrew thì cài Homebrew trước).
 2. Git: Windows cài bằng PowerShell, macOS cài qua Homebrew.
-3. Bộ skill HVN Vibe Kit, cài riêng cho dự án này: nếu bạn là Claude thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/claude/
-   vào .claude/skills/; nếu bạn là Codex thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/codex/ vào .agents/skills/. Giữ
-   nguyên mọi tệp bên trong. Kiểm đủ 8 skill: tim-hieu, xin-y-kien, len-ke-hoach, lam, kiem-thu, soat-loi, danh-gia-bao-mat, dua-len;
-   mỗi skill có tệp SKILL.md.
+3. Bộ skill HVN Vibe Kit, cài riêng cho dự án này: nếu bạn là Claude thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/claude/ vào .claude/skills/; nếu bạn là Codex thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/codex/ vào .agents/skills/. Giữ nguyên mọi tệp bên trong. Kiểm đủ 8 skill: tim-hieu, xin-y-kien, len-ke-hoach, lam, kiem-thu, soat-loi, danh-gia-bao-mat, dua-len; mỗi skill có tệp SKILL.md.
 Xong thì in bảng "Đã sẵn sàng" ba dòng Node.js, Git, Bộ skill; mỗi dòng ghi Đạt hoặc Chưa đạt kèm lý do dễ hiểu.
 ```
 
