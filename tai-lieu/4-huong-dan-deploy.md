@@ -179,8 +179,11 @@ Quay lại bản cũ chỉ đổi mã đang chạy, không đổi dữ liệu tr
 
 ## Không kịp làm xong app
 
-Nhờ trợ giảng chép thư mục `ban-hoan-chinh` (app đã làm xong đủ tính năng) vào máy, rồi deploy từ bước 2 như trên. Bạn vẫn có đường link và vẫn thực hành đủ
-các bước đưa lên.
+Tải [ws006-du-phong-phase-1.zip](https://github.com/HVN-GROUP/ws006-vibe-coding/releases/latest/download/ws006-du-phong-phase-1.zip)
+(CRM nội bộ đã xong phase 1) hoặc
+[ws006-ban-hoan-chinh.zip](https://github.com/HVN-GROUP/ws006-vibe-coding/releases/latest/download/ws006-ban-hoan-chinh.zip)
+(đã xong lead, deal, khách hàng, thành viên, báo cáo), giải nén vào `vibe-coding`, mở thư mục đó bằng công cụ AI rồi deploy từ bước 2 như
+trên. Bạn vẫn có đường link và vẫn thực hành đủ các bước đưa lên.
 
 ---
 
