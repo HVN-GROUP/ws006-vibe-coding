@@ -70,7 +70,7 @@ Cách làm việc với tôi:
 
 Mở `AGENTS.md` đọc lướt. Thấy đúng ý thì sang bước 3.
 
-## Bước 3. Tìm hiểu, xin ý kiến, lên kế hoạch
+## Bước 3. Tìm hiểu, xin ý kiến, lên kế hoạch, duyệt màn mẫu
 
 ### 3a. Đề bài
 
@@ -116,12 +116,28 @@ nhanh thì gõ "Theo khuyến nghị cho tất cả các câu còn lại". AI gh
 Trình bày bố cục giao diện: menu, các màn chính, vai trò nào thấy màn nào. Tạo luôn ke-hoach.html từ docs/ke-hoach.md. Chờ tôi duyệt.
 ```
 
-Mở `ke-hoach.html` bằng trình duyệt để xem. Đồng ý thì sang bước 4.
+Mở `ke-hoach.html` bằng trình duyệt để xem. Đồng ý thì làm màn mẫu ở 3d.
+
+### 3d. Màn giao diện mẫu
+
+Trước khi AI viết app thật, cho nó dựng một màn mẫu để bạn duyệt thiết kế và logic phân quyền. Sửa ở màn mẫu nhanh và rẻ hơn nhiều so
+với sửa app đã làm xong.
+
+```text
+Trước khi làm phase 1, dựng một màn giao diện mẫu để tôi duyệt thiết kế và logic. Ghi vào tệp mau-giao-dien.html ở thư mục gốc, mở thẳng bằng trình duyệt, không cần cài gì, không sửa mã app.
+- Khung chung của app theo bố cục trong kế hoạch: menu bên trái, thanh trên cùng, màu và phong cách trong docs/cong-nghe.md.
+- Màn danh sách lead với khoảng 10 dòng dữ liệu giả theo tệp Excel mẫu, có ô tìm, lọc trạng thái, nhãn nóng hoặc lạnh; bấm một dòng mở khung chi tiết lead.
+- Một ô chọn vai trò ở góc trên: đổi giữa Giám đốc, Sales Admin, Sales Manager, Sales, Kế toán thì menu, dữ liệu và nút thao tác đổi theo đúng bảng ai được làm gì trong kế hoạch.
+Xong thì liệt kê 5 điểm tôi nên xem, rồi chờ tôi góp ý. Tôi góp ý đến đâu thì sửa màn mẫu và cập nhật docs/ke-hoach.md đến đó.
+```
+
+Mở `mau-giao-dien.html` bằng trình duyệt, đổi lần lượt từng vai trò. Chỗ nào chưa đúng ý thì nói bằng lời, ví dụ "Kế toán không được
+thấy menu Lead", "nút Giao lead để ở đầu mỗi dòng". Ưng rồi thì sang bước 4.
 
 ## Bước 4. Làm từng phase
 
 ```text
-/lam Đồng ý kế hoạch, làm phase 1. Xong phase thì chạy thử, tích các việc đã xong trong ke-hoach.html, ghi nhật ký, lưu một mốc Git, rồi dừng chờ tôi kiểm.
+/lam Đồng ý kế hoạch và màn giao diện mẫu, làm phase 1 theo đúng màn mẫu. Xong phase thì chạy thử, tích các việc đã xong trong ke-hoach.html, ghi nhật ký, lưu một mốc Git, rồi dừng chờ tôi kiểm.
 ```
 
 Khi AI báo xong, nhờ AI đưa danh sách việc cần tự thử:

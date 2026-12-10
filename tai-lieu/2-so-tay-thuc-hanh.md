@@ -11,7 +11,7 @@ Bạn xây một CRM nội bộ cho HVN Group (6 vai trò: Giám đốc, Sales A
 | 9h18–9h48 | Nghe lý thuyết vibe coding và quy trình 20 bước, 5 chặng; bấm Cho phép khi AI hỏi. |
 | 9h48–9h52 | Đọc bảng Đã sẵn sàng, thoát hẳn rồi mở lại công cụ AI; hỏi "Liệt kê các công cụ của hvn-vibe". |
 | 9h52–10h02 | Bước 2: tạo bối cảnh dự án, đọc lướt AGENTS.md; so Excel với app. |
-| 10h02–10h28 | Bước 3: `/tim-hieu`, `/xin-y-kien`, `/len-ke-hoach`; mở `ke-hoach.html`. |
+| 10h02–10h28 | Bước 3: `/tim-hieu`, `/xin-y-kien`, `/len-ke-hoach`; mở `ke-hoach.html`; duyệt màn mẫu `mau-giao-dien.html`. |
 | 10h28–10h38 | Nghỉ. |
 | 10h38–11h13 | Bước 4: `/lam` phase 1, trong lúc chờ đọc `ke-hoach.html`; `/kiem-thu phase 1`, tự thử bảng kiểm. |
 | 11h13–11h19 | Làm phase tiếp theo nếu kịp. |
