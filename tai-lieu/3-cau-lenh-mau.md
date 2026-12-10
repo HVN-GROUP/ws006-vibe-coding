@@ -42,7 +42,8 @@ Gửi xong, trong lúc AI cài, làm luôn **Bước 5** (đăng ký và kết n
 
 Bảng ghi đủ ba dòng Đạt thì **thoát hẳn** công cụ AI rồi mở lại thư mục `vibe-coding`. Gõ `/` (Claude) hoặc `$` (Codex), thấy
 `tim-hieu` trong danh sách gợi ý là đạt. Hỏi thêm "Liệt kê các công cụ của hvn-vibe", thấy deploy và `security_check` là kết nối Vibe
-Hosting đạt.
+Hosting đạt. Hỏi tiếp "Máy đã đăng nhập GitHub chưa?"; chưa thì nhờ AI mở trang đăng nhập GitHub trên trình duyệt, bạn tự gõ mật khẩu ở
+trang đó (chưa có tài khoản thì làm sau theo tài liệu số 6, GitHub chỉ cần ở Bước 7).
 
 ## Bước 2. Tạo bối cảnh dự án
 
