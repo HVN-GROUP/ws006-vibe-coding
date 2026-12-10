@@ -2,33 +2,38 @@
 
 Bộ tài liệu cho học viên workshop của HVN GROUP, Thứ Sáu 11/12/2026.
 
-## Đầu buổi: cài đặt máy
+## Đầu buổi: chuẩn bị thư mục và cài đặt máy
 
-1. Tạo một thư mục trống tên `vibe-coding` trong thư mục **Tài liệu** (Documents) của máy.
-2. Mở thư mục đó trong **Claude Desktop** (chế độ **Code**) hoặc **ChatGPT** (**Codex**). Ứng dụng hỏi quyền đọc thư mục thì đồng ý.
-3. Bấm nút chép ở góc phải khối dưới, dán vào khung chat rồi gửi. Máy hỏi xin phép thì bấm **Cho phép**. AI cài Node.js 24, Git và bộ skill HVN Vibe Kit trong khoảng 10–20 phút,
-   trong lúc đó bạn nghe phần giới thiệu.
+1. Trong thư mục **Tài liệu** (Documents), tạo thư mục `vibe-coding`.
+2. Tải gói [ws006-vibe-coding.zip](https://github.com/HVN-GROUP/ws006-vibe-coding/releases/latest/download/ws006-vibe-coding.zip),
+   giải nén thành thư mục `ws006-vibe-coding` nằm trong `vibe-coding`. Mở `ws006-vibe-coding` thấy ba thư mục `crm-mini`,
+   `tai-lieu`, `vibe-kit` là đúng.
+3. Mở thư mục `vibe-coding` trong Claude (chế độ **Code**) hoặc ChatGPT (**Codex**). Ứng dụng hỏi quyền đọc thư mục thì đồng ý.
+4. Bấm nút chép ở góc phải khối dưới, dán vào khung chat rồi gửi. Máy hỏi xin phép thì bấm **Cho phép**. AI cài Node.js 24, Git và chép bộ skill vào dự án trong khoảng 10–20 phút.
 
 ```text
-Cài giúp tôi ba thứ. Tự làm hết, chỉ dừng khi cần tôi bấm đồng ý. Cần mật khẩu máy thì để hệ điều hành tự hiện hộp thoại, không
-hỏi trong chat. Thứ gì đã có thì bỏ qua.
+Cài giúp tôi ba thứ. Tự làm hết, chỉ dừng khi cần tôi bấm đồng ý. Cần mật khẩu máy thì để hệ điều hành tự hiện hộp thoại, không hỏi
+trong chat. Thứ gì đã có thì bỏ qua.
 1. Node.js 24: Windows cài bằng PowerShell, macOS cài qua Homebrew (chưa có Homebrew thì cài Homebrew trước).
 2. Git: Windows cài bằng PowerShell, macOS cài qua Homebrew.
-3. Bộ skill HVN Vibe Kit: làm theo mục "Hướng dẫn cài cho AI" ở https://github.com/HVN-GROUP/hvn-vibe-kit
-4. Xong thì in bảng "Đã sẵn sàng" ba dòng Node.js, Git, Bộ skill; mỗi dòng ghi Đạt hoặc Chưa đạt kèm lý do dễ hiểu.
+3. Bộ skill HVN Vibe Kit, cài riêng cho dự án này: nếu bạn là Claude thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/claude/
+   vào .claude/skills/; nếu bạn là Codex thì chép từng thư mục con của ws006-vibe-coding/vibe-kit/codex/ vào .agents/skills/. Giữ
+   nguyên mọi tệp bên trong. Kiểm đủ 8 skill: tim-hieu, xin-y-kien, len-ke-hoach, lam, kiem-thu, soat-loi, danh-gia-bao-mat, dua-len;
+   mỗi skill có tệp SKILL.md.
+Xong thì in bảng "Đã sẵn sàng" ba dòng Node.js, Git, Bộ skill; mỗi dòng ghi Đạt hoặc Chưa đạt kèm lý do dễ hiểu.
 ```
 
 Máy hỏi mật khẩu thì chỉ gõ vào hộp thoại của máy. Mật khẩu thật, khoá, token thì không bao giờ dán vào khung chat.
 
 ## Câu lệnh trong buổi
 
-Mở **[Câu lệnh mẫu](tai-lieu/3-cau-lenh-mau.md)**, bấm nút chép ở góc mỗi khối câu lệnh, dán vào khung chat của công cụ AI.
+Mở **[Câu lệnh xây CRM nội bộ](tai-lieu/3-cau-lenh-mau.md)** (Bước 0 tới Bước 7), bấm nút chép ở góc mỗi khối câu lệnh, dán vào khung chat của công cụ AI.
 
 | Tài liệu | Dùng khi |
 |---|---|
 | [1. Cài đặt máy đầu buổi](tai-lieu/1-huong-dan-chuan-bi.md) | Phút đầu: câu lệnh A, bảng "Đã sẵn sàng" |
 | [2. Sổ tay thực hành](tai-lieu/2-so-tay-thuc-hanh.md) | Lịch 120 phút, từng bước, bị kẹt thì làm gì |
-| [3. Câu lệnh mẫu](tai-lieu/3-cau-lenh-mau.md) | Mọi câu lệnh xây CRM Mini, bảng kiểm, gợi ý tự động hoá |
+| [3. Câu lệnh xây CRM nội bộ](tai-lieu/3-cau-lenh-mau.md) | Mọi câu lệnh trong buổi (Bước 0–7), bảng kiểm, khi gặp sự cố |
 | [4. Hướng dẫn đưa app lên Vibe Hosting](tai-lieu/4-huong-dan-deploy.md) | Kết nối Vibe Hosting, đưa lên, quay lại bản cũ |
 | [5. HVN Vibe Kit](tai-lieu/5-hvn-vibe-kit.md) | Bộ skill 8 bước, dùng cho app của riêng bạn sau buổi |
 | [6. GitHub](tai-lieu/6-github.md) | Sau buổi: cất mã app lên GitHub, làm cùng đồng nghiệp, đổi máy |
